@@ -1,0 +1,14 @@
+src/eia/defenses/obfuslm/defense.py
+  h_e0bd7f94e21103 110,115,167,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "199d88efe82567f006706c191d742b299762e5ad",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
