@@ -1,0 +1,34 @@
+src/eia/defenses/obfuslmp/main.py
+  s_cde0ca187d294d::t_8f28de73f882fc 1-118
+  s_cde0ca187d294d::t_42fa91c9c5e410 119-120
+src/eia/defenses/obfuslm/defense.py
+  s_cde0ca187d294d::t_0b7104a552e175 18,31,33,39,41,43,45,69,73,83,120-127,141,161,163-164,166,172-173,180,192,208
+src/eia/defenses/obfuslm/main.py
+  s_cde0ca187d294d::t_0b7104a552e175 51,72
+src/eia/defenses/obfuslmp/defense.py
+  s_cde0ca187d294d::t_8f28de73f882fc 1-184,186-189,192,194-195,199-329,332-335,337-339,341-343,345-392
+  s_cde0ca187d294d::t_5dcda2569376bb 185
+  s_cde0ca187d294d::t_b10b36b2964f86 190-191
+  s_cde0ca187d294d::t_9a0361079772cd 193
+  s_cde0ca187d294d::t_4860eae57beab9 196-198
+  s_cde0ca187d294d::t_dee71b7cb3ac96 330-331
+  s_cde0ca187d294d::t_524a84a9eeae13 336
+  s_cde0ca187d294d::t_d4d916ea6f096c 340
+  s_cde0ca187d294d::t_e8b4ef3582653b 344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "094974deba0b3b87537bb6e2db63a0bbda3810d1",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/GLM-5.2"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
