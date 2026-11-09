@@ -1,0 +1,16 @@
+src/eia/attacks/invbert/main_sensitive_eval.py
+  h_e0bd7f94e21103 29-82,129-169,231-262,327-330,353,379,385-388,392,422-439,449,456,458,465-467
+src/eia/attacks/omnimatcher/main_sensitive_eval.py
+  h_e0bd7f94e21103 35-90,144-184,257-288,350-353,376,404,410-413,418,449-466,476,483,485,492-494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b7e27a80bfff4cac5b561f6f312873e463c5f8a3",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
