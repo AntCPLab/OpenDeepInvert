@@ -1,0 +1,14 @@
+src/eia/attacks/invbert/main_eval.py
+  h_e0bd7f94e21103 6,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6963217eed95ba94c55007d92a6362f774098db6",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
