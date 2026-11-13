@@ -1,0 +1,18 @@
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 264
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 87
+src/eia/defenses/antofus/obfuscation.py
+  h_e0bd7f94e21103 375,782,794,809,823
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c35c15acd51f18dce66505280ee5b20435f7c90a",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
