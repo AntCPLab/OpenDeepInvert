@@ -1,0 +1,18 @@
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 20-21,90-92,169-171,431-446,493,495-503,505-522
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 62-76,99-101,104,127-128
+src/eia/defenses/antofus/obfuscation.py
+  h_e0bd7f94e21103 124,235-355,363-365,367,369-371,377-381,383-389,391,394-395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "72db1b1a060128c78a0228906f9554a6c8211278",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
