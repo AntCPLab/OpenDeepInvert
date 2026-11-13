@@ -1,0 +1,14 @@
+src/eia/defenses/antofus/obfuscation.py
+  h_e0bd7f94e21103 480-481,488,492-493,504-505,626-627,632
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3d1152d61b5a88ab15f22ce77d8bae74f66c1dec",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
