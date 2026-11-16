@@ -1,0 +1,20 @@
+src/eia/defenses/antofus/defense.py
+  s_cde0ca187d294d::t_615b00090165c7 365-368
+  s_cde0ca187d294d::t_979ab53d5f931a 364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e476f7ffbcf0492d0bee3c2f3ba4e7fc9e45a510",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
