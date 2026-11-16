@@ -1,0 +1,45 @@
+src/eia/defenses/plain/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,54,62-63
+src/eia/defenses/textobfuscator/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 17-18,25,75,90-91
+src/eia/defenses/custext/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,67,80-81
+src/eia/defenses/aloepri/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,102,118-119
+src/eia/defenses/santext/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,67,80-81
+src/eia/defenses/antofus/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,75,86-87
+src/eia/defenses/sentinellms/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,51,60-61
+src/eia/defenses/cape/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 9-10,17,51,62-63
+src/eia/defenses/dpforward/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 9-10,17,61,74-75
+src/eia/defenses/osnip/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 30-31,38,154,174-175
+src/eia/defenses/noir/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 23-24,31,86,99-100
+src/eia/defenses/datamix/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 9-10,17,51,62-63
+src/eia/defenses/obfuslm/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 6-7,14,66,78-79
+src/eia/defenses/dpnr/main.py
+  s_cde0ca187d294d::t_1ae41b70e05024 9-10,17,56,68-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fed7c556658b0a57945a786613001ba28beee74c",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
