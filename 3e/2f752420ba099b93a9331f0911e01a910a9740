@@ -1,0 +1,19 @@
+src/eia/defenses/plain/main.py
+  s_cde0ca187d294d::t_1a0f7cbf9d34e6 14-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3e2f752420ba099b93a9331f0911e01a910a9740",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
