@@ -1,0 +1,14 @@
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 385-387,399-404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dcff217454997fa61c908b419a77f3d0e4ead468",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
