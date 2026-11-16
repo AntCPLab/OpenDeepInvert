@@ -1,0 +1,23 @@
+src/eia/defenses/obfuslm/defense.py
+  s_cde0ca187d294d::t_49881270e80a33 106
+src/eia/defenses/textobfuscator/defense.py
+  s_cde0ca187d294d::t_e10a5ddb6e2e9c 72
+src/eia/defenses/datamix/defense.py
+  s_cde0ca187d294d::t_3f9ca3da05a101 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23cb3caa587a319561a717225eaa1096cee52628",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
