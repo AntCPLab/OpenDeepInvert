@@ -1,0 +1,14 @@
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 189-193,197-199,202-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1d79cd820584efe7b21710dc4ffd7a22f440e908",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
