@@ -1,0 +1,22 @@
+src/eia/defenses/aloepri/defense.py
+  h_e0bd7f94e21103 164,195-200,202,212,283-284,286-290
+src/eia/defenses/aloepri/obfuscation.py
+  h_e0bd7f94e21103 30,34-37,39-41,46-48,57-82,236,241,246-247,252,271-272,274-275,280,282,284-285
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 98-101,176,180,212-217,219,228,300-301,305-309
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 35-42,52,54,94
+src/eia/defenses/antofus/obfuscation.py
+  h_e0bd7f94e21103 30,32-35,37-42,44-47,60-91,165,168,172-186,189,207,210,225-227,238-242,247-252,254-256,259-265,267,274,286-288,293-294,298-301,379-381,399-400,406,410,425,435,441-445,447,454-458,463,468,470,472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fa77d12b23f5f76cf655385cc5d212d4e232f719",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
