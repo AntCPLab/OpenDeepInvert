@@ -1,0 +1,14 @@
+src/eia/defenses/aloepri/defense.py
+  h_e0bd7f94e21103 59-66,74-79,280-283,295-299,301-305,318-320,345-347,349-350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c6905800e070dda0811c5200ea861aeeb507ac5b",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
