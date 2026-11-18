@@ -1,0 +1,44 @@
+src/eia/common_run.py
+  h_e0bd7f94e21103 95-101
+src/eia/defenses/aloepri/main.py
+  h_e0bd7f94e21103 103
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 91
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 73-75,414-418,424-476
+src/eia/defenses/cape/main.py
+  h_e0bd7f94e21103 52
+src/eia/defenses/custext/main.py
+  h_e0bd7f94e21103 68
+src/eia/defenses/datamix/main.py
+  h_e0bd7f94e21103 52
+src/eia/defenses/dpforward/main.py
+  h_e0bd7f94e21103 62
+src/eia/defenses/dpnr/main.py
+  h_e0bd7f94e21103 57
+src/eia/defenses/noir/main.py
+  h_e0bd7f94e21103 87
+src/eia/defenses/obfuslm/main.py
+  h_e0bd7f94e21103 67
+src/eia/defenses/osnip/main.py
+  h_e0bd7f94e21103 155
+src/eia/defenses/plain/main.py
+  h_e0bd7f94e21103 55
+src/eia/defenses/santext/main.py
+  h_e0bd7f94e21103 68
+src/eia/defenses/sentinellms/main.py
+  h_e0bd7f94e21103 52
+src/eia/defenses/textobfuscator/main.py
+  h_e0bd7f94e21103 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78725d49706ce566e039f773d7fa4d2185da64f1",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
