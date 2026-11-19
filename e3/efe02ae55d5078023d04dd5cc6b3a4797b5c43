@@ -1,0 +1,14 @@
+src/eia/defenses/antofus/bench_key_gen.py
+  h_e0bd7f94e21103 1-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e3efe02ae55d5078023d04dd5cc6b3a4797b5c43",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
