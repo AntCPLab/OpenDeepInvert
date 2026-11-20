@@ -1,0 +1,30 @@
+src/eia/attacks/attncrack/attack.py
+  h_e0bd7f94e21103 302
+src/eia/attacks/invbert/attack.py
+  h_e0bd7f94e21103 87
+src/eia/attacks/inversion_models.py
+  h_e0bd7f94e21103 11,307,309,311-312,317,319,321,326,386,392,396-397,402,408,421,427,512,520,525-526,536,542,555,561
+src/eia/attacks/omnimatcher/attack.py
+  h_e0bd7f94e21103 285
+src/eia/attacks/omnimatcher/beam.py
+  h_e0bd7f94e21103 7,217
+src/eia/attacks/pia/attack.py
+  h_e0bd7f94e21103 43,129
+src/eia/common_run.py
+  h_e0bd7f94e21103 5,9,15-19,22-24,103-122
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 263-264,618,637-638
+src/eia/utils/manager.py
+  h_e0bd7f94e21103 16-52,60-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "00497909f62ceddd8c442b4a09e7bda98c679f4a",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
