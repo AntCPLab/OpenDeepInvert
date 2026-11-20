@@ -1,0 +1,20 @@
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 134-144,361-373,375,382,391-395,538-539
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 4-6,71-80,86-90,109-110,127,140-145
+src/eia/defenses/antofus/quantization.py
+  h_e0bd7f94e21103 1-167
+src/eia/defenses/antofus/quantized_defense.py
+  h_e0bd7f94e21103 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bee2eb8605a8d9d35018c2a63fd3fca8e67cc493",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
