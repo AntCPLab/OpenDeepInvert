@@ -1,0 +1,21 @@
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 386,394-400,403
+src/eia/utils/cte.py
+  h_e0bd7f94e21103 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bf0d0a00a4480a3c111fdddf4cd8c85ab1a8e9f5",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_39185dcdbd8eb9": 18,
+    "t_c4879750ebd9ee": 18,
+    "t_c80e9f94195ffc": 18
+  }
+}
