@@ -1,0 +1,16 @@
+src/eia/attacks/invbert/attack.py
+  h_e0bd7f94e21103 59,75
+src/eia/attacks/knn/attack.py
+  h_e0bd7f94e21103 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c03e3aa0863b0ca4daee1076f139ae520173fbcb",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
