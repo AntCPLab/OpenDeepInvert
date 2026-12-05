@@ -1,0 +1,18 @@
+src/eia/attacks/pia/main.py
+  h_e0bd7f94e21103 22,169
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 386,394-406,409-425
+src/eia/utils/cte.py
+  h_e0bd7f94e21103 39-58,147-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cd3502209b4a9bffd7dd826c7cba03d59089218c",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
