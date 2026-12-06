@@ -1,0 +1,16 @@
+src/eia/attacks/pia/attack.py
+  h_e0bd7f94e21103 446-447,492-493
+src/eia/attacks/pia/utils.py
+  h_e0bd7f94e21103 66-69,142-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "514159407c542a4d5e5c0ef181bea968e0a888bd",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
