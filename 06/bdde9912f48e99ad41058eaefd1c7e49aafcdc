@@ -1,0 +1,20 @@
+scripts/diag_cte_hidden_scale.py
+  h_e0bd7f94e21103 270,272-275,277
+src/eia/attacks/knn/attack.py
+  h_e0bd7f94e21103 9,58-66
+src/eia/attacks/pia/attack.py
+  h_e0bd7f94e21103 30,124-133,137,139-150
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 33-50,292-296,298,301-302,305-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "06bdde9912f48e99ad41058eaefd1c7e49aafcdc",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
