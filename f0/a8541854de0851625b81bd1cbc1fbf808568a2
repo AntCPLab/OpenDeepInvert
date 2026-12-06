@@ -1,0 +1,20 @@
+src/eia/attacks/pia/attack.py
+  h_e0bd7f94e21103 59-65
+src/eia/attacks/pia/main.py
+  h_e0bd7f94e21103 61-64
+src/eia/attacks/pia/main_attack.py
+  h_e0bd7f94e21103 56-59
+src/eia/attacks/pia/main_sensitive_eval.py
+  h_e0bd7f94e21103 270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f0a8541854de0851625b81bd1cbc1fbf808568a2",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
