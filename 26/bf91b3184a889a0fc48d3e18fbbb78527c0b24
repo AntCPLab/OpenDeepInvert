@@ -1,0 +1,14 @@
+scripts/diag_cte_hidden_scale.py
+  h_e0bd7f94e21103 1-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "26bf91b3184a889a0fc48d3e18fbbb78527c0b24",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
