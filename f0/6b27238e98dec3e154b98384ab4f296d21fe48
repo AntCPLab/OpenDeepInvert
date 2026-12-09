@@ -1,0 +1,24 @@
+src/eia/defenses/antofus/awq_defense.py
+  h_e0bd7f94e21103 1-74
+src/eia/defenses/antofus/defense.py
+  h_e0bd7f94e21103 653-662,673-674
+src/eia/defenses/antofus/main.py
+  h_e0bd7f94e21103 32-38,56,58,177-182,203-205,209,238-243
+src/eia/defenses/basic_defense.py
+  h_e0bd7f94e21103 14,687-716,718-729,732-733,739,750-751,753,755-781
+src/eia/formats/awq.py
+  h_e0bd7f94e21103 52,55-56,123-136,240-258,288,298-302,308,312,361-376,381-446,478,484
+src/eia/model_mapping.py
+  h_e0bd7f94e21103 7,14-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f06b27238e98dec3e154b98384ab4f296d21fe48",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
