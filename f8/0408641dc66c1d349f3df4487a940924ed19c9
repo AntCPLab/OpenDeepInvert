@@ -1,0 +1,18 @@
+scripts/check_awq_roundtrip.py
+  h_e0bd7f94e21103 1-154
+src/eia/formats/__init__.py
+  h_e0bd7f94e21103 1
+src/eia/formats/awq.py
+  h_e0bd7f94e21103 1-558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f80408641dc66c1d349f3df4487a940924ed19c9",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
