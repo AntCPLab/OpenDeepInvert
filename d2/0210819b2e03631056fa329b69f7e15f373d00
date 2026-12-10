@@ -1,0 +1,14 @@
+scripts/diag_awq_index_search.py
+  h_e0bd7f94e21103 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d20210819b2e03631056fa329b69f7e15f373d00",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
