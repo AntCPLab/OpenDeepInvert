@@ -1,0 +1,14 @@
+scripts/diag_awq_reference.py
+  h_e0bd7f94e21103 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "54b42f568e18c7a78300dd8b4775e1d43f754f1c",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
