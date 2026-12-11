@@ -1,0 +1,16 @@
+scripts/check_awq_roundtrip.py
+  h_e0bd7f94e21103 78-79,81
+scripts/diag_awq_scale_fold.py
+  h_e0bd7f94e21103 1-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bad0f2a26f8c0712ea4072688619e8aeffa02ece",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
