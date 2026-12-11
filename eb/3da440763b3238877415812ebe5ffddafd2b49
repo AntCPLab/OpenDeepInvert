@@ -1,0 +1,14 @@
+src/eia/formats/awq.py
+  h_e0bd7f94e21103 274-280,286,288-289,293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eb3da440763b3238877415812ebe5ffddafd2b49",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
