@@ -1,0 +1,17 @@
+requirements.txt
+  h_e0bd7f94e21103 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "324d3c13ffad34d488d65cba12d307372bf8f5ad",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9f4c835f48cc49": 538
+  }
+}
