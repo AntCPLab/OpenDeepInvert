@@ -1,0 +1,29 @@
+src/eia/attacks/invbert/attack.py
+  s_e1c710a8b88af1::t_b3a2ef1dcaadbd 334,338,344,347
+src/eia/attacks/inversion_models.py
+  s_e1c710a8b88af1::t_18db19a0104609 259
+  s_e1c710a8b88af1::t_65c62367ec9e8e 22-23,27,29-31
+  s_e1c710a8b88af1::t_894177c2928477 99,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2bdba28f39295fc9f81b50ca3d0c3d5cd972486a",
+  "prompts": {},
+  "sessions": {
+    "s_e1c710a8b88af1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "0971a0e8-e774-4fd1-bc4f-cace5379c0ea",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18db19a0104609": 575,
+    "t_65c62367ec9e8e": 575,
+    "t_b3a2ef1dcaadbd": 576,
+    "t_dd12b7b0194a1e": 575
+  }
+}
