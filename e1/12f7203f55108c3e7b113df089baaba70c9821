@@ -1,0 +1,18 @@
+scripts/check_awq_roundtrip.py
+  h_e0bd7f94e21103 10,14-24,43-45,50,67,136-139,175,203,213,219-222,241-242,246-249,252,263
+scripts/diag_awq_index_search.py
+  h_e0bd7f94e21103 99
+src/eia/formats/awq.py
+  h_e0bd7f94e21103 17-18,21,28-37,74-82,165-167,175-178,191,209,227,257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e112f7203f55108c3e7b113df089baaba70c9821",
+  "prompts": {},
+  "humans": {
+    "h_e0bd7f94e21103": {
+      "author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
