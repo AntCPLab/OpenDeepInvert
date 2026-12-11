@@ -1,0 +1,19 @@
+scripts/diag_awq_reference.py
+  s_cde0ca187d294d::t_9f4c835f48cc49 48,78-94,97,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc359998ee482b6028902d1860a74f0f08e6e55e",
+  "prompts": {},
+  "sessions": {
+    "s_cde0ca187d294d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-29fc034c-d73e-4ef7-98d3-30349b8fb45d",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "zicofish <zhicong303@gmail.com>"
+    }
+  }
+}
