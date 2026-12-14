@@ -1,0 +1,16 @@
+transformers==4.57.1
+datasets
+scikit-learn
+scipy
+evaluate
+seqeval
+nltk
+rouge-score
+accelerate
+lap
+tensorboard
+matplotlib
+peft
+prv_accountant
+#wheel
+#flash-attn

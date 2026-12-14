@@ -1,0 +1,24 @@
+[submodule "sentinellm-aaai2024"]
+	path = sentinellm-aaai2024
+	url = https://github.com/abhijitmishra/sentinellm-aaai2024
+[submodule "DP-Forward"]
+	path = DP-Forward
+	url = https://github.com/xiangyue9607/DP-Forward.git
+[submodule "TextMixer"]
+	path = TextMixer
+	url = https://github.com/LuLuLuyi/TextMixer.git
+[submodule "TextObfuscator"]
+	path = TextObfuscator
+	url = https://github.com/xzhou20/TextObfuscator.git
+[submodule "SanText"]
+	path = SanText
+	url = https://github.com/xiangyue9607/SanText.git
+[submodule "CAPE"]
+	path = CAPE
+	url = https://github.com/NapierNLP/CAPE.git
+[submodule "CusText"]
+	path = CusText
+	url = https://github.com/sai4july/CusText.git
+[submodule "TextFusion"]
+	path = TextFusion
+	url = https://github.com/xzhou20/TextFusion.git
