@@ -14,19 +14,6 @@ from eia.vis import plot_point_groups, plot_contrastive_point_groups
 file_ext = 'pdf'
 
 n_neighbors = 10
-# token1 = 'Ġshirt'
-# token2 = 'Ġsweater'
-# token1 = 'Ġmovies'
-# token2 = 'Ġfilmmakers'
-# token1 = 'Ġtheir'
-# token2 = 'Ġyour'
-# token1 = 'Ġmusic'
-# token2 = 'Ġsongs'
-# token2 = 'Ġjazz'
-# token1 = 'Ġheart'
-# token2 = 'Ġsouls'
-# token1 = 'Ġlife'
-# token2 = 'Ġexistence'
 token1 = 'Ġaudience'
 token2 = 'Ġcrowd'
 
